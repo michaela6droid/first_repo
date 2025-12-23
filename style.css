@@ -1,0 +1,40 @@
+
+
+.emeka {
+    color: #f5f5f5; /* Light text color for the 'hottest' center */
+    font-family: 'Courier New', Courier, monospace;
+    background-color: black;
+    font-size: 80px;
+    text-align: center;
+    /* Apply the animation */
+    animation: flicker 2s infinite; 
+}
+
+/* The magic happens with text-shadow */
+.emeka {
+    text-shadow:
+        0px -1px 3px #fff,   /* Innermost layer (white/hottest) */
+        0px -2px 6px #FF3,   /* Second layer (yellow) */
+        0px -6px 12px #F90,  /* Middle layer (orange) */
+        0px -10px 20px #C33; /* Outermost layer (red) */
+}
+
+/* Define the flickering animation */
+@keyframes flicker {
+    0%, 100% {
+        /* Base shadow size at start and end */
+        text-shadow:
+            0px -1px 3px #fff,
+            0px -2px 6px #FF3,
+            0px -6px 12px #F90,
+            0px -10px 20px #C33;
+    }
+    50% {
+        /* Larger blur radius in the middle of the animation for a flicker effect */
+        text-shadow:
+            0px -2px 5px #fff,
+            0px -5px 15px #FF3,
+            0px -12px 30px #F90,
+            0px -25px 50px #C33;
+    }
+}

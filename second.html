@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="Sample HTML for Learning">
+    <meta name="keywords" content="HTML, Learning, Sample">
+    <meta name="author" content="Student">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>HTML Learning Sample</title>
+
+    <style>
+        body {
+            font-family: Arial, 'Times New Roman', Times, serif;
+            background-color: #f3ebeb;
+        }
+        header, footer {
+            background-color: #1a1919;
+            color: white;
+            padding: 10px;
+        }
+        section {
+            background-color: white;
+            padding: 15px;
+            margin: 10px 0;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>Welcome to HTML Learning</h1>
+        <p>This page shows common HTML tags</p>
+    </header>
+
+    <!-- Navigation -->
+    <nav>
+        <a href="#text">Text</a> |
+        <a href="#list">Lists</a> |
+        <a href="#table">Table</a> |
+        <a href="#form">Form</a>
+    </nav>
+
+    <!-- Section: Text -->
+    <section id="text">
+        <h2>Text Formatting</h2>
+        <p>This is a <strong>strong</strong> text and this is <em>emphasized</em>.</p>
+        <P><table>boy,girl,man</table></P>
+        <p>This is <b>bold</b>, <i>italic</i>, <u>underlined</u>, and <mark>highlighted</mark>.</p>
+        <p>Line break example:<br>Second line</p>
+        <hr>
+    </section>
+
+    <!-- Section: List -->
+    <section id="list">
+        <h2>Lists</h2>
+
+        <h3>Unordered List</h3>
+        <ul>
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+        </ul>
+
+        <h3>Ordered List</h3>
+        <ol>
+            <li>Learn HTML</li>
+            <li>Learn CSS</li>
+            <li>Learn JS</li>
+        </ol>
+    </section>
+
+   
+                    <td>10</td>
+                </tr> <!-- Section: Table -->
+    <section id="table">
+        <h2>Table</h2>
+        <tableborder="1">
+            <thead>
+                <tr>
+                    <th>Name</th>
+                    <th>Age</th>
+                    <th>Class</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Alice</td>
+                    <td>15</td>
+                <tr>
+                    <td>Bob</td>
+                    <td>16</td>
+                    <td>11</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <!-- Section: Image & Link -->
+    <section>
+        <h2>Image and Link</h2>
+        <img src="https://tse1.mm.bing.net/th/id/OIP.sxYUXBlZz4pFbKWBFDVDdAHaO0?rs=1&pid=ImgDetMain&o=7&rm=3" height=200px width=200px alt="Sample Image">
+        <br>
+        <a href="https://www.example.com" target="_blank">Visit Example Website</a>
+    </section>
+
+    <!-- Section: Form -->
+    <section id="form">
+        <h2>Form</h2>
+        <form>
+            <label>Name:</label><br>
+            <input type="text" name="name"><br><br>
+
+            <label>Email:</label><br>
+            <input type="email" name="email"><br><br>
+
+            <label>Password:</label><br>
+            <input type="password" name="password"><br><br>
+
+            <label>Gender:</label><br>
+            <input type="radio" name="gender"> Male
+            <input type="radio" name="gender"> Female<br><br>
+
+            <label>Skills:</label><br>
+            <input type="checkbox"> HTML
+            <input type="checkbox"> CSS
+            <input type="checkbox"> JS<br><br>
+
+            <label>Message:</label><br>
+            <textarea rows="4" cols="30"></textarea><br><br>
+
+            <button id="clicked" type="submit">Submit</button>
+        </form>
+    </section>
+  <script>
+        // Get the element by its id
+        const button = document.getElementById('clicked');
+
+        // Add an event listener for the 'click' event
+        button.addEventListener('click', function() {
+            // Display an alert when the button is clicked
+            alert('I am clicked!');
+        });
+    </script>
+    <script>
+document.addEventListener("mousemove", function (e) {
+    const dot = document.createElement("div");
+
+    dot.style.position = "fixed";
+    dot.style.left = e.clientX + "px";
+    dot.style.top = e.clientY + "px";
+    dot.style.width = "10px";
+    dot.style.height = "10px";
+    dot.style.borderRadius = "50%";
+    dot.style.pointerEvents = "none";
+
+    // random color
+    dot.style.backgroundColor =
+        "hsl(" + Math.random() * 360 + ", 100%, 60%)";
+
+    dot.style.boxShadow = "0 0 10px currentColor";
+    dot.style.transition = "opacity 0.6s ease, transform 0.6s ease";
+
+    document.body.appendChild(dot);
+
+    // fade & shrink
+    setTimeout(() => {
+        dot.style.opacity = "0";
+        dot.style.transform = "scale(0)";
+    }, 50);
+
+    // remove from DOM
+    setTimeout(() => {
+        dot.remove();
+    }, 600);
+});
+</script>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 HTML Learning Page</p>
+    </footer>
+
+</body>
+</html>
