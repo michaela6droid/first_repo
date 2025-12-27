@@ -1,0 +1,30 @@
+/* {
+    margin:10;
+    padding:17;
+    box-sizing:border-box;
+    background-color:blue; */
+/* } */
+.header{
+    display:flex;
+    background-color:blue;
+    font-family:serif;
+    margin:0px;
+    padding:20px;
+}
+.navigation nav{
+    background-color:blue;
+    display:flex;
+    /* flex-direction:row; */
+    align-items:flex-end;
+    justify-content:flex-end;
+    gap:30px;
+}
+.navigation button{
+    background-color: transparent; 
+  border: none;                  
+  color: white;                  
+  font-size: 16px;
+  padding: 10px 20px;
+  cursor: pointer;
+}
+/* httpscolorlib.comwpwp-contentuploadssites2landing-fast-free-html-landing-page-site-template.jpg */
